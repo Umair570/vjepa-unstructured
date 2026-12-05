@@ -1,7 +1,14 @@
 # Do Latent World Models Help in Unstructured Traffic?
 ### A careful evaluation of a V-JEPA 2 latent predictor on structured and unstructured roads
 
-Muhammad Umair Ashraf (271047570), Talha Khan (271045552), Muhammad Talha Zulfiqar (271046276)
+## Authors
+
+| Name | Roll No. |
+|---|---|
+| Muhammad Umair Ashraf | 271047570 |
+| Talha Khan | 271045552 |
+| Muhammad Talha Zulfiqar | 271046276 |
+
 Dept. of Computer Science, Forman Christian College (A Chartered University), Lahore, Pakistan. Course CSCS 456.
 
 This repository holds all code, notebooks (with their outputs), selection lists, results, figures and the report for the project.
