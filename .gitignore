@@ -1,0 +1,7 @@
+# data is not part of the repository
+*.zip
+subset*/
+runs/
+__pycache__/
+.ipynb_checkpoints/
+~$*

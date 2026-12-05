@@ -1,0 +1,11 @@
+# Colab notebooks install these themselves; listed for running locally
+torch
+transformers>=4.53
+ultralytics
+opencv-python
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+tqdm
